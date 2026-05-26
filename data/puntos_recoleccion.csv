@@ -1,0 +1,7 @@
+id,nombre,latitud,longitud,tipo,sector,prioridad,turno_sugerido,demanda_estimada_m3,observacion
+0,Planta Pongor,-9.5270,-77.5700,deposito,Pongor,alta,mañana,0,Depósito inicial y final
+1,Parque de Los Leones,-9.5220,-77.5290,referencia,Independencia Centro,media,mañana,1.2,Punto de referencia urbano
+2,Centenario,-9.5200,-77.5300,sector,Centenario,alta,mañana,3.5,Sector con alta generación
+3,Shancayan,-9.5080,-77.5250,sector,Shancayan,alta,mañana,3.0,Sector residencial
+4,Quinuacocha,-9.5150,-77.5350,sector,Quinuacocha,media,mañana,2.4,Sector de repaso
+5,Entrada de Independencia,-9.5180,-77.5280,punto_basura,Independencia Centro,alta,noche,2.8,Punto crítico de acumulación

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_793a3b571fadb98806032e207d6d46de {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; top: 10px; left: 50px; z-index: 1000; background-color: white; padding: 8px 15px; border-radius: 8px; border: 2px solid green; font-weight: bold;">
+        RUTA OPTIMIZADA (despues de Tabu) - Distancia: 10.46 km
+    </div>
+    
+    
+            <div class="folium-map" id="map_793a3b571fadb98806032e207d6d46de" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_793a3b571fadb98806032e207d6d46de = L.map(
+                "map_793a3b571fadb98806032e207d6d46de",
+                {
+                    center: [-9.5230645, -77.5510465],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_793a3b571fadb98806032e207d6d46de);
+
+            
+
+        
+    
+            var tile_layer_9ad83bd55ca0b652f86e889e6ac7492e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9ad83bd55ca0b652f86e889e6ac7492e.addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            var marker_8f5c6381fbc9e018c53820479f23b787 = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            var icon_bc277eba678ae0d4d5164de7c75f678e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f3ebdaef20900be1a1f24e680236bcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01ba8d3461bcf67c9e5cb9525255ee6e = $(`<div id="html_01ba8d3461bcf67c9e5cb9525255ee6e" style="width: 100.0%; height: 100.0%;">Planta Pongor depósito municipal (deposito)</div>`)[0];
+                popup_9f3ebdaef20900be1a1f24e680236bcf.setContent(html_01ba8d3461bcf67c9e5cb9525255ee6e);
+            
+        
+
+        marker_8f5c6381fbc9e018c53820479f23b787.bindPopup(popup_9f3ebdaef20900be1a1f24e680236bcf)
+        ;
+
+        
+    
+    
+            marker_8f5c6381fbc9e018c53820479f23b787.bindTooltip(
+                `<div>
+                     Planta Pongor depósito municipal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8f5c6381fbc9e018c53820479f23b787.setIcon(icon_bc277eba678ae0d4d5164de7c75f678e);
+            
+    
+            var marker_f0deab534f28ba68ada60aa5a0a08a20 = L.marker(
+                [-9.519329, -77.533593],
+                {
+}
+            ).addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            var icon_50c317abbc09c9a16f1afc14e4f17f74 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7341d52bd1afe8a8f07dab9b72447269 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cb37a50ee717cf1605fdd0cc23b0267 = $(`<div id="html_9cb37a50ee717cf1605fdd0cc23b0267" style="width: 100.0%; height: 100.0%;">Punto crítico Pasaje Nicolás de Bari (punto_basura)</div>`)[0];
+                popup_7341d52bd1afe8a8f07dab9b72447269.setContent(html_9cb37a50ee717cf1605fdd0cc23b0267);
+            
+        
+
+        marker_f0deab534f28ba68ada60aa5a0a08a20.bindPopup(popup_7341d52bd1afe8a8f07dab9b72447269)
+        ;
+
+        
+    
+    
+            marker_f0deab534f28ba68ada60aa5a0a08a20.bindTooltip(
+                `<div>
+                     Punto crítico Pasaje Nicolás de Bari
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f0deab534f28ba68ada60aa5a0a08a20.setIcon(icon_50c317abbc09c9a16f1afc14e4f17f74);
+            
+    
+            var poly_line_20fed17598d28764f42bf0e2d64d616a = L.polyline(
+                [[-9.5283203, -77.5595472], [-9.5266798, -77.5541449], [-9.5260333, -77.553857], [-9.525712, -77.5533434], [-9.5256653, -77.5519761], [-9.5247975, -77.5516285], [-9.525173, -77.5459089], [-9.5254868, -77.5453088], [-9.5245715, -77.5423733], [-9.5258412, -77.5423203], [-9.5242815, -77.5385249], [-9.5244852, -77.5381284], [-9.5244969, -77.5376457], [-9.5246643, -77.5375444], [-9.5249207, -77.5374242], [-9.5255103, -77.5370369], [-9.5262228, -77.5368678], [-9.5266897, -77.5365543], [-9.526884, -77.5360649], [-9.5271367, -77.5354161], [-9.525672, -77.5349213], [-9.5258214, -77.5329644], [-9.5258217, -77.5328623], [-9.5256943, -77.5328617], [-9.5246912, -77.5328642], [-9.5236842, -77.5329122], [-9.5234958, -77.5329392], [-9.5229931, -77.5330019], [-9.5222916, -77.5330082], [-9.5216978, -77.5330125], [-9.5216037, -77.5330132], [-9.5206427, -77.5330202], [-9.519652, -77.5330353], [-9.5186025, -77.5330466], [-9.5186228, -77.5331304], [-9.5196695, -77.5331069], [-9.5206529, -77.5331003], [-9.5217069, -77.5330905], [-9.5222975, -77.5330827], [-9.5230077, -77.5330542], [-9.5235121, -77.5329928], [-9.5236896, -77.5329712], [-9.5246825, -77.5329623], [-9.5250564, -77.5329697], [-9.5256874, -77.5329611], [-9.5255502, -77.5349185], [-9.525672, -77.5349213], [-9.5271367, -77.5354161], [-9.526884, -77.5360649], [-9.5266897, -77.5365543], [-9.5262228, -77.5368678], [-9.5255103, -77.5370369], [-9.5249207, -77.5374242], [-9.5246643, -77.5375444], [-9.5244969, -77.5376457], [-9.5244852, -77.5381284], [-9.5242815, -77.5385249], [-9.5258412, -77.5423203], [-9.5245715, -77.5423733], [-9.5254868, -77.5453088], [-9.525173, -77.5459089], [-9.5247975, -77.5516285], [-9.5256653, -77.5519761], [-9.525712, -77.5533434], [-9.5260333, -77.553857], [-9.5266798, -77.5541449], [-9.5283203, -77.5595472]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            poly_line_20fed17598d28764f42bf0e2d64d616a.bindTooltip(
+                `<div>
+                     RUTA OPTIMIZADA (despues de Tabu)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1ad3192401b7b158b0fed0f2af148728 = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            var div_icon_df6f54fa2672feba3cf1e50f920bacfc = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e0\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_1ad3192401b7b158b0fed0f2af148728.setIcon(div_icon_df6f54fa2672feba3cf1e50f920bacfc);
+            
+    
+            var marker_bdb13783e7ba52e5a54b2902312daf8c = L.marker(
+                [-9.519329, -77.533593],
+                {
+}
+            ).addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            var div_icon_b691e59d3df887d182156745d64940db = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e1\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_bdb13783e7ba52e5a54b2902312daf8c.setIcon(div_icon_b691e59d3df887d182156745d64940db);
+            
+    
+            var marker_14a8deaa558d1c6f12a76dc77fde7b8c = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_793a3b571fadb98806032e207d6d46de);
+        
+    
+            var div_icon_a001e4b5ffca8c1cd5d327355336c753 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e2\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_14a8deaa558d1c6f12a76dc77fde7b8c.setIcon(div_icon_a001e4b5ffca8c1cd5d327355336c753);
+            
+</script>
+</html>

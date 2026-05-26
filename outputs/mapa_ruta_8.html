@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fe71008476509f9f1505d2b2a7300673 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fe71008476509f9f1505d2b2a7300673" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fe71008476509f9f1505d2b2a7300673 = L.map(
+                "map_fe71008476509f9f1505d2b2a7300673",
+                {
+                    center: [-9.512176666666667, -77.532159],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bf3a0b1d4efd373049c5934259a584cb = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bf3a0b1d4efd373049c5934259a584cb.addTo(map_fe71008476509f9f1505d2b2a7300673);
+        
+    
+            var feature_group_d30a6ee4a598dd29562f325da3c5e76e = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_30d3cb1aa16f2596aa5e0284fe81c481 = L.marker(
+                [-9.506878, -77.543431],
+                {
+}
+            ).addTo(feature_group_d30a6ee4a598dd29562f325da3c5e76e);
+        
+    
+            var icon_f5632c6145efdf4f70e4a4ab893b5645 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7c41bb4817460f6ffde2be8d26af0b68 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed72486ceb7a1a0b5982af79da7cb142 = $(`<div id="html_ed72486ceb7a1a0b5982af79da7cb142" style="width: 100.0%; height: 100.0%;">Planta Pongor (deposito)</div>`)[0];
+                popup_7c41bb4817460f6ffde2be8d26af0b68.setContent(html_ed72486ceb7a1a0b5982af79da7cb142);
+            
+        
+
+        marker_30d3cb1aa16f2596aa5e0284fe81c481.bindPopup(popup_7c41bb4817460f6ffde2be8d26af0b68)
+        ;
+
+        
+    
+    
+            marker_30d3cb1aa16f2596aa5e0284fe81c481.bindTooltip(
+                `<div>
+                     Planta Pongor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_30d3cb1aa16f2596aa5e0284fe81c481.setIcon(icon_f5632c6145efdf4f70e4a4ab893b5645);
+            
+    
+            var marker_0d384e895eea1c4de7f753bcd3010800 = L.marker(
+                [-9.514688, -77.526484],
+                {
+}
+            ).addTo(feature_group_d30a6ee4a598dd29562f325da3c5e76e);
+        
+    
+            var icon_81ac7db0805c2b5153ab9dcab65d57a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ff992d5880d8f8a98623a15d75748b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_391b518f5ab3f63a2100a2f0d431ad68 = $(`<div id="html_391b518f5ab3f63a2100a2f0d431ad68" style="width: 100.0%; height: 100.0%;">Shancayan (sector)</div>`)[0];
+                popup_5ff992d5880d8f8a98623a15d75748b5.setContent(html_391b518f5ab3f63a2100a2f0d431ad68);
+            
+        
+
+        marker_0d384e895eea1c4de7f753bcd3010800.bindPopup(popup_5ff992d5880d8f8a98623a15d75748b5)
+        ;
+
+        
+    
+    
+            marker_0d384e895eea1c4de7f753bcd3010800.bindTooltip(
+                `<div>
+                     Shancayan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d384e895eea1c4de7f753bcd3010800.setIcon(icon_81ac7db0805c2b5153ab9dcab65d57a1);
+            
+    
+            var marker_233be07fe60057ef2fcd0718ec705f9c = L.marker(
+                [-9.514964, -77.526562],
+                {
+}
+            ).addTo(feature_group_d30a6ee4a598dd29562f325da3c5e76e);
+        
+    
+            var icon_8f9334d738ad3e7dead0b5a6362557ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5572beb45fbe43ca30dfb79ac8035f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2794e61ddcafd2672ccd87cd19de0f2a = $(`<div id="html_2794e61ddcafd2672ccd87cd19de0f2a" style="width: 100.0%; height: 100.0%;">Entrada Shancayan (punto_basura)</div>`)[0];
+                popup_b5572beb45fbe43ca30dfb79ac8035f9.setContent(html_2794e61ddcafd2672ccd87cd19de0f2a);
+            
+        
+
+        marker_233be07fe60057ef2fcd0718ec705f9c.bindPopup(popup_b5572beb45fbe43ca30dfb79ac8035f9)
+        ;
+
+        
+    
+    
+            marker_233be07fe60057ef2fcd0718ec705f9c.bindTooltip(
+                `<div>
+                     Entrada Shancayan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_233be07fe60057ef2fcd0718ec705f9c.setIcon(icon_8f9334d738ad3e7dead0b5a6362557ea);
+            
+    
+            feature_group_d30a6ee4a598dd29562f325da3c5e76e.addTo(map_fe71008476509f9f1505d2b2a7300673);
+        
+    
+            var feature_group_1ed3f1bb7088d8cb6d7bf9362faff2d6 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_e6d8f6cf2a8ccb514ea1f84e51706de3 = L.polyline(
+                [[-9.5065656, -77.5438929], [-9.5076985, -77.5391021], [-9.5069491, -77.5380955], [-9.5062704, -77.5368172], [-9.5054003, -77.5366165], [-9.5031079, -77.5353525], [-9.5051321, -77.5347222], [-9.505797, -77.5345378], [-9.5068961, -77.5342578], [-9.5077176, -77.5340461], [-9.5085561, -77.5338054], [-9.5093999, -77.5335658], [-9.5101692, -77.5333356], [-9.5101104, -77.5328761], [-9.5100629, -77.5324494], [-9.5100434, -77.5322176], [-9.5112657, -77.5322277], [-9.5114826, -77.5320767], [-9.5120458, -77.5310637], [-9.5131529, -77.5297528], [-9.5138726, -77.5283844], [-9.514832, -77.5280019], [-9.5147153, -77.5275815], [-9.514826, -77.5268506], [-9.5149341, -77.526671], [-9.5147999, -77.5265008], [-9.5146956, -77.5264272], [-9.5147999, -77.5265008], [-9.5150144, -77.5265767], [-9.5149341, -77.526671], [-9.514826, -77.5268506], [-9.5147153, -77.5275815], [-9.514832, -77.5280019], [-9.5138726, -77.5283844], [-9.5131529, -77.5297528], [-9.5120458, -77.5310637], [-9.5114826, -77.5320767], [-9.5112657, -77.5322277], [-9.5100434, -77.5322176], [-9.5100629, -77.5324494], [-9.5101104, -77.5328761], [-9.5101692, -77.5333356], [-9.5093999, -77.5335658], [-9.5085561, -77.5338054], [-9.5077176, -77.5340461], [-9.5068961, -77.5342578], [-9.505797, -77.5345378], [-9.5051321, -77.5347222], [-9.5031079, -77.5353525], [-9.5054003, -77.5366165], [-9.5062704, -77.5368172], [-9.5069491, -77.5380955], [-9.5076985, -77.5391021], [-9.5065656, -77.5438929]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(feature_group_1ed3f1bb7088d8cb6d7bf9362faff2d6);
+        
+    
+            poly_line_e6d8f6cf2a8ccb514ea1f84e51706de3.bindTooltip(
+                `<div>
+                     Ruta inicial
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_1ed3f1bb7088d8cb6d7bf9362faff2d6.addTo(map_fe71008476509f9f1505d2b2a7300673);
+        
+    
+            var feature_group_c1637ac85fb409b6a4eaecccc89dd71a = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_35f2bfaa8fed66c198a8cdddba5391bf = L.polyline(
+                [[-9.5065656, -77.5438929], [-9.5076985, -77.5391021], [-9.5069491, -77.5380955], [-9.5062704, -77.5368172], [-9.5054003, -77.5366165], [-9.5031079, -77.5353525], [-9.5051321, -77.5347222], [-9.505797, -77.5345378], [-9.5068961, -77.5342578], [-9.5077176, -77.5340461], [-9.5085561, -77.5338054], [-9.5093999, -77.5335658], [-9.5101692, -77.5333356], [-9.5101104, -77.5328761], [-9.5100629, -77.5324494], [-9.5100434, -77.5322176], [-9.5112657, -77.5322277], [-9.5114826, -77.5320767], [-9.5120458, -77.5310637], [-9.5131529, -77.5297528], [-9.5138726, -77.5283844], [-9.514832, -77.5280019], [-9.5147153, -77.5275815], [-9.514826, -77.5268506], [-9.5149341, -77.526671], [-9.5147999, -77.5265008], [-9.5146956, -77.5264272], [-9.5147999, -77.5265008], [-9.5150144, -77.5265767], [-9.5149341, -77.526671], [-9.514826, -77.5268506], [-9.5147153, -77.5275815], [-9.514832, -77.5280019], [-9.5138726, -77.5283844], [-9.5131529, -77.5297528], [-9.5120458, -77.5310637], [-9.5114826, -77.5320767], [-9.5112657, -77.5322277], [-9.5100434, -77.5322176], [-9.5100629, -77.5324494], [-9.5101104, -77.5328761], [-9.5101692, -77.5333356], [-9.5093999, -77.5335658], [-9.5085561, -77.5338054], [-9.5077176, -77.5340461], [-9.5068961, -77.5342578], [-9.505797, -77.5345378], [-9.5051321, -77.5347222], [-9.5031079, -77.5353525], [-9.5054003, -77.5366165], [-9.5062704, -77.5368172], [-9.5069491, -77.5380955], [-9.5076985, -77.5391021], [-9.5065656, -77.5438929]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(feature_group_c1637ac85fb409b6a4eaecccc89dd71a);
+        
+    
+            poly_line_35f2bfaa8fed66c198a8cdddba5391bf.bindTooltip(
+                `<div>
+                     Ruta optimizada
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_19272c5fc02219021bdd4ea81c306460 = L.marker(
+                [-9.506878, -77.543431],
+                {
+}
+            ).addTo(feature_group_c1637ac85fb409b6a4eaecccc89dd71a);
+        
+    
+            var div_icon_7c379da50008a9caf459b3fd47a60a70 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e0\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_19272c5fc02219021bdd4ea81c306460.setIcon(div_icon_7c379da50008a9caf459b3fd47a60a70);
+            
+    
+            var marker_4f48d524d76655da2b179a140f402eab = L.marker(
+                [-9.514688, -77.526484],
+                {
+}
+            ).addTo(feature_group_c1637ac85fb409b6a4eaecccc89dd71a);
+        
+    
+            var div_icon_1d874009ab2b5c7b74bb5819dd4bde4c = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e1\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_4f48d524d76655da2b179a140f402eab.setIcon(div_icon_1d874009ab2b5c7b74bb5819dd4bde4c);
+            
+    
+            var marker_ea5a4ce5a4c4b476ea751c774bc4c879 = L.marker(
+                [-9.514964, -77.526562],
+                {
+}
+            ).addTo(feature_group_c1637ac85fb409b6a4eaecccc89dd71a);
+        
+    
+            var div_icon_b5037f22759aa67e46f9fa226e19827b = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e2\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_ea5a4ce5a4c4b476ea751c774bc4c879.setIcon(div_icon_b5037f22759aa67e46f9fa226e19827b);
+            
+    
+            var marker_752732151874a43e3c232ba2a1b053d8 = L.marker(
+                [-9.506878, -77.543431],
+                {
+}
+            ).addTo(feature_group_c1637ac85fb409b6a4eaecccc89dd71a);
+        
+    
+            var div_icon_bb7e7ce6ce59ea71fed3fe5773e6b3da = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid green;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e3\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_752732151874a43e3c232ba2a1b053d8.setIcon(div_icon_bb7e7ce6ce59ea71fed3fe5773e6b3da);
+            
+    
+            feature_group_c1637ac85fb409b6a4eaecccc89dd71a.addTo(map_fe71008476509f9f1505d2b2a7300673);
+        
+    
+            var layer_control_c29672423a90fc8a3610d503d99e04fb_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_bf3a0b1d4efd373049c5934259a584cb,
+                },
+                overlays :  {
+                    "Puntos" : feature_group_d30a6ee4a598dd29562f325da3c5e76e,
+                    "Ruta inicial" : feature_group_1ed3f1bb7088d8cb6d7bf9362faff2d6,
+                    "Ruta optimizada" : feature_group_c1637ac85fb409b6a4eaecccc89dd71a,
+                },
+            };
+            let layer_control_c29672423a90fc8a3610d503d99e04fb = L.control.layers(
+                layer_control_c29672423a90fc8a3610d503d99e04fb_layers.base_layers,
+                layer_control_c29672423a90fc8a3610d503d99e04fb_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_fe71008476509f9f1505d2b2a7300673);
+
+        
+</script>
+</html>

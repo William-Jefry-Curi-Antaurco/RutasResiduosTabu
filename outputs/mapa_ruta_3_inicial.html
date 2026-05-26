@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_65476a53720fd163a5cd39a59a2f2ec2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; top: 10px; left: 50px; z-index: 1000; background-color: white; padding: 8px 15px; border-radius: 8px; border: 2px solid gray; font-weight: bold;">
+        RUTA INICIAL (antes de optimizar) - Distancia: 10.98 km
+    </div>
+    
+    
+            <div class="folium-map" id="map_65476a53720fd163a5cd39a59a2f2ec2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_65476a53720fd163a5cd39a59a2f2ec2 = L.map(
+                "map_65476a53720fd163a5cd39a59a2f2ec2",
+                {
+                    center: [-9.5217735, -77.55105900000001],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+
+            
+
+        
+    
+            var tile_layer_baff8aa1ed87c48322b14c1214669d5f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_baff8aa1ed87c48322b14c1214669d5f.addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            var marker_70ecd6379977fe37e0580b40b267b190 = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            var icon_08b4bfb83fc90b37ef5dac78a309b077 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_168cd860b5c9f950ddb5e62d46ab50f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d639b6254a0d2b88d99e52e3e7ff683 = $(`<div id="html_6d639b6254a0d2b88d99e52e3e7ff683" style="width: 100.0%; height: 100.0%;">Planta Pongor depósito municipal (deposito)</div>`)[0];
+                popup_168cd860b5c9f950ddb5e62d46ab50f5.setContent(html_6d639b6254a0d2b88d99e52e3e7ff683);
+            
+        
+
+        marker_70ecd6379977fe37e0580b40b267b190.bindPopup(popup_168cd860b5c9f950ddb5e62d46ab50f5)
+        ;
+
+        
+    
+    
+            marker_70ecd6379977fe37e0580b40b267b190.bindTooltip(
+                `<div>
+                     Planta Pongor depósito municipal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_70ecd6379977fe37e0580b40b267b190.setIcon(icon_08b4bfb83fc90b37ef5dac78a309b077);
+            
+    
+            var marker_5981783f6546020bde85f416a502b3a5 = L.marker(
+                [-9.516747, -77.533618],
+                {
+}
+            ).addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            var icon_8710282e14ba32b72bf745f5ab0f91f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e47d5368d7a3db0b50cceb5645faa2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01ba88c4dac00dbf95fa8d48ad4f7d9e = $(`<div id="html_01ba88c4dac00dbf95fa8d48ad4f7d9e" style="width: 100.0%; height: 100.0%;">Punto crítico Jr. Los Geranios (punto_basura)</div>`)[0];
+                popup_2e47d5368d7a3db0b50cceb5645faa2a.setContent(html_01ba88c4dac00dbf95fa8d48ad4f7d9e);
+            
+        
+
+        marker_5981783f6546020bde85f416a502b3a5.bindPopup(popup_2e47d5368d7a3db0b50cceb5645faa2a)
+        ;
+
+        
+    
+    
+            marker_5981783f6546020bde85f416a502b3a5.bindTooltip(
+                `<div>
+                     Punto crítico Jr. Los Geranios
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5981783f6546020bde85f416a502b3a5.setIcon(icon_8710282e14ba32b72bf745f5ab0f91f1);
+            
+    
+            var poly_line_7966bdcd04653ce4178ae153b4b5d1c7 = L.polyline(
+                [[-9.5283203, -77.5595472], [-9.5266798, -77.5541449], [-9.5260333, -77.553857], [-9.525712, -77.5533434], [-9.5256653, -77.5519761], [-9.5247975, -77.5516285], [-9.525173, -77.5459089], [-9.5254868, -77.5453088], [-9.5245715, -77.5423733], [-9.5258412, -77.5423203], [-9.5242815, -77.5385249], [-9.5244852, -77.5381284], [-9.5244969, -77.5376457], [-9.5246643, -77.5375444], [-9.5249207, -77.5374242], [-9.5255103, -77.5370369], [-9.5262228, -77.5368678], [-9.5266897, -77.5365543], [-9.526884, -77.5360649], [-9.5271367, -77.5354161], [-9.525672, -77.5349213], [-9.5258214, -77.5329644], [-9.5258217, -77.5328623], [-9.5256943, -77.5328617], [-9.5246912, -77.5328642], [-9.5236842, -77.5329122], [-9.5234958, -77.5329392], [-9.5229931, -77.5330019], [-9.5222916, -77.5330082], [-9.5216978, -77.5330125], [-9.5216037, -77.5330132], [-9.5206427, -77.5330202], [-9.519652, -77.5330353], [-9.5186025, -77.5330466], [-9.5176052, -77.5330652], [-9.5167114, -77.5330686], [-9.5166305, -77.5326332], [-9.5170961, -77.5326269], [-9.5175765, -77.5326205], [-9.518462, -77.5326011], [-9.5186025, -77.5330466], [-9.5186228, -77.5331304], [-9.5196695, -77.5331069], [-9.5206529, -77.5331003], [-9.5217069, -77.5330905], [-9.5222975, -77.5330827], [-9.5230077, -77.5330542], [-9.5235121, -77.5329928], [-9.5236896, -77.5329712], [-9.5246825, -77.5329623], [-9.5250564, -77.5329697], [-9.5256874, -77.5329611], [-9.5255502, -77.5349185], [-9.525672, -77.5349213], [-9.5271367, -77.5354161], [-9.526884, -77.5360649], [-9.5266897, -77.5365543], [-9.5262228, -77.5368678], [-9.5255103, -77.5370369], [-9.5249207, -77.5374242], [-9.5246643, -77.5375444], [-9.5244969, -77.5376457], [-9.5244852, -77.5381284], [-9.5242815, -77.5385249], [-9.5258412, -77.5423203], [-9.5245715, -77.5423733], [-9.5254868, -77.5453088], [-9.525173, -77.5459089], [-9.5247975, -77.5516285], [-9.5256653, -77.5519761], [-9.525712, -77.5533434], [-9.5260333, -77.553857], [-9.5266798, -77.5541449], [-9.5283203, -77.5595472]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            poly_line_7966bdcd04653ce4178ae153b4b5d1c7.bindTooltip(
+                `<div>
+                     RUTA INICIAL (antes de optimizar)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_78487917c6a3e37f32d5771be241b4ec = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            var div_icon_d7e3e2c4a2754645458fea130983a2e6 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid gray;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e0\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_78487917c6a3e37f32d5771be241b4ec.setIcon(div_icon_d7e3e2c4a2754645458fea130983a2e6);
+            
+    
+            var marker_eb22dcc64e845add901ec861f99eab51 = L.marker(
+                [-9.516747, -77.533618],
+                {
+}
+            ).addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            var div_icon_e73badb98b7d563ad21ba567210a2ea2 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid gray;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e1\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_eb22dcc64e845add901ec861f99eab51.setIcon(div_icon_e73badb98b7d563ad21ba567210a2ea2);
+            
+    
+            var marker_9b591ff2f898832e98a9e5fbae5f9d55 = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_65476a53720fd163a5cd39a59a2f2ec2);
+        
+    
+            var div_icon_3db8b8b99de98eeed6b0158c80fe1953 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:white;border:2px solid gray;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;font-size:12px;line-height:20px;\"\u003e2\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+        
+    
+                marker_9b591ff2f898832e98a9e5fbae5f9d55.setIcon(div_icon_3db8b8b99de98eeed6b0158c80fe1953);
+            
+</script>
+</html>

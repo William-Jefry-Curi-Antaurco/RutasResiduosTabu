@@ -1,0 +1,2 @@
+﻿Ruta,Puntos,Vehiculo,Capacidad (m3),Demanda (m3),Ocupacion (%),Dist. inicial (km),Dist. optimizada (km),Mejora (km),Mejora (%),T. total (h),Cumple tiempo
+1,6,Nuevo,15,0,0.0,12.54,11.62,0.92,7.32,1.95,Si

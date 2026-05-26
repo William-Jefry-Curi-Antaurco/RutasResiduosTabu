@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ef1feada860f0dde4ec975f7609a5bc4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 50px; right: 50px; z-index: 1000; background-color: white; padding: 10px; border-radius: 5px; border: 1px solid gray; font-size: 12px;">
+        <b>Leyenda</b><br>
+        <span style="color:red;">●</span> Deposito<br>
+        <span style="color:darkred;">●</span> Punto de basura<br>
+        <span style="color:blue;">●</span> Sector<br>
+        <span style="color:green;">●</span> Referencia<br>
+        <span style="color:purple;">●</span> Recicladora<br>
+        <span style="color:blue;">○</span> Area de influencia
+    </div>
+    
+    
+            <div class="folium-map" id="map_ef1feada860f0dde4ec975f7609a5bc4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ef1feada860f0dde4ec975f7609a5bc4 = L.map(
+                "map_ef1feada860f0dde4ec975f7609a5bc4",
+                {
+                    center: [-9.519072857142858, -77.53877714285714],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+
+            
+
+        
+    
+            var tile_layer_bbf9fa8616d202cef46a85a226685562 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bbf9fa8616d202cef46a85a226685562.addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var marker_374ae915fbb62d57a187b73078508a48 = L.marker(
+                [-9.5268, -77.5685],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_fed7ebf06a78f57427345719788b1c6d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6d0c5860a38d9e10be634d4395b69c8a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ea47257633d7ce9c7da70c401703383 = $(`<div id="html_0ea47257633d7ce9c7da70c401703383" style="width: 100.0%; height: 100.0%;"><b>Planta Pongor depósito municipal</b><br>Tipo: deposito<br>DEPOSITO PRINCIPAL</div>`)[0];
+                popup_6d0c5860a38d9e10be634d4395b69c8a.setContent(html_0ea47257633d7ce9c7da70c401703383);
+            
+        
+
+        marker_374ae915fbb62d57a187b73078508a48.bindPopup(popup_6d0c5860a38d9e10be634d4395b69c8a)
+        ;
+
+        
+    
+    
+            marker_374ae915fbb62d57a187b73078508a48.bindTooltip(
+                `<div>
+                     Planta Pongor depósito municipal (DEPOSITO)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_374ae915fbb62d57a187b73078508a48.setIcon(icon_fed7ebf06a78f57427345719788b1c6d);
+            
+    
+            var marker_639e137f1e5549bab7b138cd4f413fa5 = L.marker(
+                [-9.516747, -77.533618],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_ea416491827dc98d157665fb84de8fd4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "trash",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac670478a266720a3b87c706992d9493 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e60d55ba2ab70fb19dfb7deed8dab11 = $(`<div id="html_0e60d55ba2ab70fb19dfb7deed8dab11" style="width: 100.0%; height: 100.0%;">Punto crítico Jr. Los Geranios<br>Tipo: punto_basura<br>Demanda: 0 m3<br>Sector: Los Angeles<br>Prioridad: alta</div>`)[0];
+                popup_ac670478a266720a3b87c706992d9493.setContent(html_0e60d55ba2ab70fb19dfb7deed8dab11);
+            
+        
+
+        marker_639e137f1e5549bab7b138cd4f413fa5.bindPopup(popup_ac670478a266720a3b87c706992d9493)
+        ;
+
+        
+    
+    
+            marker_639e137f1e5549bab7b138cd4f413fa5.bindTooltip(
+                `<div>
+                     Punto crítico Jr. Los Geranios (punto_basura)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_639e137f1e5549bab7b138cd4f413fa5.setIcon(icon_ea416491827dc98d157665fb84de8fd4);
+            
+    
+            var marker_792aea3a2a3d470112715d055007fd8c = L.marker(
+                [-9.516614, -77.533908],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_19a697d79a947de2c2dac91c96d05d43 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "trash",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_27a82e78a008d5203fe553e43c300d8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ff1009bcb993ee1b87c6f29b82c555a = $(`<div id="html_0ff1009bcb993ee1b87c6f29b82c555a" style="width: 100.0%; height: 100.0%;">Punto crítico Jr. Los Geranios<br>Tipo: punto_basura<br>Demanda: 0 m3<br>Sector: Los Angeles<br>Prioridad: alta</div>`)[0];
+                popup_27a82e78a008d5203fe553e43c300d8e.setContent(html_0ff1009bcb993ee1b87c6f29b82c555a);
+            
+        
+
+        marker_792aea3a2a3d470112715d055007fd8c.bindPopup(popup_27a82e78a008d5203fe553e43c300d8e)
+        ;
+
+        
+    
+    
+            marker_792aea3a2a3d470112715d055007fd8c.bindTooltip(
+                `<div>
+                     Punto crítico Jr. Los Geranios (punto_basura)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_792aea3a2a3d470112715d055007fd8c.setIcon(icon_19a697d79a947de2c2dac91c96d05d43);
+            
+    
+            var marker_a9ff91fed97a7dc830888fa675432bac = L.marker(
+                [-9.517819, -77.534061],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_bda0155e207ad22eed613b4c15a281af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "trash",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f553cab55366a18a4e5ab0d1c63c34a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5b4722a2124c6db7c8f849d3e7421de = $(`<div id="html_b5b4722a2124c6db7c8f849d3e7421de" style="width: 100.0%; height: 100.0%;">Punto crítico Jr. Los Geranios<br>Tipo: punto_basura<br>Demanda: 0 m3<br>Sector: Los Angeles<br>Prioridad: alta</div>`)[0];
+                popup_f553cab55366a18a4e5ab0d1c63c34a8.setContent(html_b5b4722a2124c6db7c8f849d3e7421de);
+            
+        
+
+        marker_a9ff91fed97a7dc830888fa675432bac.bindPopup(popup_f553cab55366a18a4e5ab0d1c63c34a8)
+        ;
+
+        
+    
+    
+            marker_a9ff91fed97a7dc830888fa675432bac.bindTooltip(
+                `<div>
+                     Punto crítico Jr. Los Geranios (punto_basura)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9ff91fed97a7dc830888fa675432bac.setIcon(icon_bda0155e207ad22eed613b4c15a281af);
+            
+    
+            var marker_a71533752de867d4178b2f8c6800729f = L.marker(
+                [-9.518586, -77.534067],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_4699ee20308aca106071d285b5fcef77 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "trash",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b0b865cb612ceb120d4b373829e38be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11a8be1b3b429eeebed20693896e56ca = $(`<div id="html_11a8be1b3b429eeebed20693896e56ca" style="width: 100.0%; height: 100.0%;">Punto crítico Jr. Los Geranios con Huaylas<br>Tipo: punto_basura<br>Demanda: 0 m3<br>Sector: Los Angeles<br>Prioridad: alta</div>`)[0];
+                popup_2b0b865cb612ceb120d4b373829e38be.setContent(html_11a8be1b3b429eeebed20693896e56ca);
+            
+        
+
+        marker_a71533752de867d4178b2f8c6800729f.bindPopup(popup_2b0b865cb612ceb120d4b373829e38be)
+        ;
+
+        
+    
+    
+            marker_a71533752de867d4178b2f8c6800729f.bindTooltip(
+                `<div>
+                     Punto crítico Jr. Los Geranios con Huaylas (punto_basura)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a71533752de867d4178b2f8c6800729f.setIcon(icon_4699ee20308aca106071d285b5fcef77);
+            
+    
+            var marker_55b725a8d6e2aed8587b1a53bc113551 = L.marker(
+                [-9.519329, -77.533593],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_b1d90e466fdd11e6ec025ad5d153b67c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "trash",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d6ace0d97fe6ab97d516096db7ad149 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cc84f512d48582432b067ee62346eb8 = $(`<div id="html_0cc84f512d48582432b067ee62346eb8" style="width: 100.0%; height: 100.0%;">Punto crítico Pasaje Nicolás de Bari<br>Tipo: punto_basura<br>Demanda: 0 m3<br>Sector: Los Angeles<br>Prioridad: alta</div>`)[0];
+                popup_7d6ace0d97fe6ab97d516096db7ad149.setContent(html_0cc84f512d48582432b067ee62346eb8);
+            
+        
+
+        marker_55b725a8d6e2aed8587b1a53bc113551.bindPopup(popup_7d6ace0d97fe6ab97d516096db7ad149)
+        ;
+
+        
+    
+    
+            marker_55b725a8d6e2aed8587b1a53bc113551.bindTooltip(
+                `<div>
+                     Punto crítico Pasaje Nicolás de Bari (punto_basura)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_55b725a8d6e2aed8587b1a53bc113551.setIcon(icon_b1d90e466fdd11e6ec025ad5d153b67c);
+            
+    
+            var marker_568b714f8a0f04ed59a8f59ba8a2c73e = L.marker(
+                [-9.517615, -77.533693],
+                {
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var icon_db13f0612fd78666a9946b84e4ca1aad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "trash",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb401722cfe8412c8c0976939ab040e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e26d0257b8e349bda8c67849c9f0588 = $(`<div id="html_6e26d0257b8e349bda8c67849c9f0588" style="width: 100.0%; height: 100.0%;">Punto crítico Calle Los Ángeles<br>Tipo: punto_basura<br>Demanda: 0 m3<br>Sector: Los Angeles<br>Prioridad: alta</div>`)[0];
+                popup_cb401722cfe8412c8c0976939ab040e2.setContent(html_6e26d0257b8e349bda8c67849c9f0588);
+            
+        
+
+        marker_568b714f8a0f04ed59a8f59ba8a2c73e.bindPopup(popup_cb401722cfe8412c8c0976939ab040e2)
+        ;
+
+        
+    
+    
+            marker_568b714f8a0f04ed59a8f59ba8a2c73e.bindTooltip(
+                `<div>
+                     Punto crítico Calle Los Ángeles (punto_basura)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_568b714f8a0f04ed59a8f59ba8a2c73e.setIcon(icon_db13f0612fd78666a9946b84e4ca1aad);
+            
+    
+            var circle_dc6d976549be2eafb6e27c12df02a150 = L.circle(
+                [-9.516747, -77.533618],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50, "stroke": true, "weight": 1}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+        var popup_58a3995926da2ff2aba96a383516f8d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e706f66c41da2cac52ece4a7381a8df = $(`<div id="html_0e706f66c41da2cac52ece4a7381a8df" style="width: 100.0%; height: 100.0%;">Area de influencia: 50m</div>`)[0];
+                popup_58a3995926da2ff2aba96a383516f8d6.setContent(html_0e706f66c41da2cac52ece4a7381a8df);
+            
+        
+
+        circle_dc6d976549be2eafb6e27c12df02a150.bindPopup(popup_58a3995926da2ff2aba96a383516f8d6)
+        ;
+
+        
+    
+    
+            var circle_72a3b5542ea1d81f31e67bad54f86c0f = L.circle(
+                [-9.516614, -77.533908],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50, "stroke": true, "weight": 1}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+        var popup_ac99cf55477d5ad2c64e8ade58d714a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9b507e63a34b76727a8c52ac9e53d9f = $(`<div id="html_e9b507e63a34b76727a8c52ac9e53d9f" style="width: 100.0%; height: 100.0%;">Area de influencia: 50m</div>`)[0];
+                popup_ac99cf55477d5ad2c64e8ade58d714a4.setContent(html_e9b507e63a34b76727a8c52ac9e53d9f);
+            
+        
+
+        circle_72a3b5542ea1d81f31e67bad54f86c0f.bindPopup(popup_ac99cf55477d5ad2c64e8ade58d714a4)
+        ;
+
+        
+    
+    
+            var circle_3e1bb4bc346199664ec1a88cecb265d6 = L.circle(
+                [-9.517819, -77.534061],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50, "stroke": true, "weight": 1}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+        var popup_54b899c674ede6752c974b183f982c91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3fd45203bc0cfd0a584cb381b8f0665 = $(`<div id="html_c3fd45203bc0cfd0a584cb381b8f0665" style="width: 100.0%; height: 100.0%;">Area de influencia: 50m</div>`)[0];
+                popup_54b899c674ede6752c974b183f982c91.setContent(html_c3fd45203bc0cfd0a584cb381b8f0665);
+            
+        
+
+        circle_3e1bb4bc346199664ec1a88cecb265d6.bindPopup(popup_54b899c674ede6752c974b183f982c91)
+        ;
+
+        
+    
+    
+            var circle_fcf16774a97708b590cd098bfb7e9419 = L.circle(
+                [-9.518586, -77.534067],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50, "stroke": true, "weight": 1}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+        var popup_b55511b90e505f33c3b09cc96c7f00d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b83f3dd26b223dd3acd7cd61dbee6f7 = $(`<div id="html_9b83f3dd26b223dd3acd7cd61dbee6f7" style="width: 100.0%; height: 100.0%;">Area de influencia: 50m</div>`)[0];
+                popup_b55511b90e505f33c3b09cc96c7f00d0.setContent(html_9b83f3dd26b223dd3acd7cd61dbee6f7);
+            
+        
+
+        circle_fcf16774a97708b590cd098bfb7e9419.bindPopup(popup_b55511b90e505f33c3b09cc96c7f00d0)
+        ;
+
+        
+    
+    
+            var circle_9026c0f8d6d5be439d38c29377c5eca0 = L.circle(
+                [-9.519329, -77.533593],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50, "stroke": true, "weight": 1}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+        var popup_dd38f48dafd707714c1743370e080b9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d67c7f054eb483799f930281d0640729 = $(`<div id="html_d67c7f054eb483799f930281d0640729" style="width: 100.0%; height: 100.0%;">Area de influencia: 50m</div>`)[0];
+                popup_dd38f48dafd707714c1743370e080b9a.setContent(html_d67c7f054eb483799f930281d0640729);
+            
+        
+
+        circle_9026c0f8d6d5be439d38c29377c5eca0.bindPopup(popup_dd38f48dafd707714c1743370e080b9a)
+        ;
+
+        
+    
+    
+            var circle_d11e5a1f9ac2747ed69b42016d59729c = L.circle(
+                [-9.517615, -77.533693],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50, "stroke": true, "weight": 1}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+        var popup_8bb56fcc222102082182eae73c48fcb1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25bc8bc0ec5e5ac0b25b135bdcaac537 = $(`<div id="html_25bc8bc0ec5e5ac0b25b135bdcaac537" style="width: 100.0%; height: 100.0%;">Area de influencia: 50m</div>`)[0];
+                popup_8bb56fcc222102082182eae73c48fcb1.setContent(html_25bc8bc0ec5e5ac0b25b135bdcaac537);
+            
+        
+
+        circle_d11e5a1f9ac2747ed69b42016d59729c.bindPopup(popup_8bb56fcc222102082182eae73c48fcb1)
+        ;
+
+        
+    
+    
+            var heat_map_25e9e811640797316f248cb304bbcb2f = L.heatLayer(
+                [[-9.516747, -77.533618], [-9.516614, -77.533908], [-9.517819, -77.534061], [-9.518586, -77.534067], [-9.519329, -77.533593], [-9.517615, -77.533693]],
+                {
+  "minOpacity": 0.3,
+  "maxZoom": 18,
+  "radius": 15,
+  "blur": 10,
+}
+            );
+        
+    
+            heat_map_25e9e811640797316f248cb304bbcb2f.addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+        
+    
+            var layer_control_c3d2e526d2ab794c7d92b484c76d21fb_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_bbf9fa8616d202cef46a85a226685562,
+                },
+                overlays :  {
+                    "macro_element_25e9e811640797316f248cb304bbcb2f" : heat_map_25e9e811640797316f248cb304bbcb2f,
+                },
+            };
+            let layer_control_c3d2e526d2ab794c7d92b484c76d21fb = L.control.layers(
+                layer_control_c3d2e526d2ab794c7d92b484c76d21fb_layers.base_layers,
+                layer_control_c3d2e526d2ab794c7d92b484c76d21fb_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_ef1feada860f0dde4ec975f7609a5bc4);
+
+        
+</script>
+</html>
